@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfólio Acadêmico - Lucas Gomes Carvalho</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Importando CSS externo -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- ====== CABEÇALHO ====== -->
+    <header>
+      <div class="logo-area">
+        <div class="avatar">LG</div>
+        <div class="logo-text">
+          <span>Lucas Gomes Carvalho</span>
+          <span>Portfólio Acadêmico · IoT</span>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#areas">Áreas do Saber</a></li>
+          <li><a href="#votacao">Votação</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ====== SEÇÃO SOBRE ====== -->
+    <section id="sobre" class="fade-up">
+      <div class="card">
+        <div class="hero">
+          <div>
+            <span class="tag">Portfólio Acadêmico · Ensino Médio Técnico</span>
+            <h1>Olá, eu sou o Lucas Gomes Carvalho.</h1>
+            <p class="hero-subtitle">
+              Tenho <strong>19 anos</strong> e estou no meu último ano do Ensino Médio Técnico no Senac,
+              onde irei me formar em <span class="hero-highlight">IoT (Internet das Coisas)</span>.
+            </p>
+            <p>
+              Durante minha trajetória escolar, participei de diversos projetos que marcaram meu desenvolvimento:
+              atuei em equipes de <strong>robótica</strong>, contribuindo para conquistas importantes para o Senac;
+              fui selecionado como <strong>Diretor de Imagem e Vídeo</strong> no projeto <strong>SENAMUN</strong>;
+              e integrei o <strong>time oficial de foguetes (Nível 4)</strong>, participando de uma competição
+              nacional na qual conquistamos <strong>medalha de ouro</strong>.
+            </p>
+            <div class="hero-metadata">
+              <span>Formação: IoT · Senac</span>
+              <span>Projetos: Robótica, SENAMUN, Foguetes</span>
+              <span>Período: 3º ano</span>
+            </div>
+          </div>
+
+          <div class="foto-lucas"> 
+            <img src="./Image.png" alt="Foto de Lucas Gomes Carvalho">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ÁREAS DO SABER ====== -->
+    <section id="areas" class="fade-up">
+      <div class="card">
+        <h2>Trabalhos por Áreas do Saber</h2>
+
+        <div class="areas-grid">
+          <!-- Linguagens -->
+          <div class="area-card">
+            <h3>Linguagens</h3>
+            <div class="area-chip">
+              <span>Português</span>
+              <span>Inglês</span>
+              <span>Artes</span>
+              <span>Educação Física</span>
+            </div>
+            <ul class="work-list">
+              <li>Produção de texto dissertativo-argumentativo.</li>
+              <li>Apresentação em inglês.</li>
+              <li>Projeto artístico (manto japonês).</li>
+            </ul>
+          </div>
+
+          <!-- Ciências da Natureza -->
+          <div class="area-card">
+            <h3>Ciências da Natureza</h3>
+            <div class="area-chip">
+              <span>Biologia</span>
+              <span>Química</span>
+              <span>Física</span>
+            </div>
+            <ul class="work-list">
+              <li>Estudo de plantas.</li>
+              <li>Experimentos com imãs.</li>
+              <li>Reações químicas do cotidiano.</li>
+            </ul>
+          </div>
+
+          <!-- Matemática -->
+          <div class="area-card">
+            <h3>Matemática</h3>
+            <div class="area-chip">
+              <span>Estatística</span>
+              <span>Funções</span>
+              <span>Geometria</span>
+            </div>
+            <ul class="work-list">
+              <li>Análise de dados.</li>
+              <li>Funções do 1º grau.</li>
+              <li>Medidas de dispersão.</li>
+            </ul>
+          </div>
+
+          <!-- Humanas -->
+          <div class="area-card">
+            <h3>Ciências Humanas</h3>
+            <div class="area-chip">
+              <span>História</span>
+              <span>Geografia</span>
+              <span>Sociologia</span>
+              <span>Filosofia</span>
+            </div>
+            <ul class="work-list">
+              <li>Simulação da ONU.</li>
+              <li>Impactos sociais da tecnologia.</li>
+              <li>Ética na inovação.</li>
+            </ul>
+          </div>
+
+          <!-- Técnico -->
+          <div class="area-card">
+            <h3>Técnico / Profissionalizante</h3>
+            <div class="area-chip">
+              <span>IoT</span>
+              <span>Programação</span>
+              <span>Protótipos</span>
+            </div>
+            <ul class="work-list">
+              <li>Robótica com sensores.</li>
+              <li>Sistema IoT com tag.</li>
+              <li>Foguete nível 4 – medalha de ouro.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== VOTAÇÃO ====== -->
+    <section id="votacao" class="fade-up">
+      <div class="card">
+        <h2>Sistema de Votação – Melhor Trabalho</h2>
+        <p>Escolha o trabalho mais relevante.</p>
+
+        <div class="votacao-grid">
+          <div>
+            <h3>Trabalhos em destaque</h3>
+            <div id="vote-items-container"></div>
+          </div>
+
+          <div>
+            <h3>Ranking de Votos</h3>
+            <ul id="ranking-list" class="ranking-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTATO ====== -->
+    <section id="contato" class="fade-up">
+      <div class="card card-contact">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <span class="tag">Contato profissional</span>
+            <h2>Vamos falar?</h2>
+            <p>Entre em contato para projetos, parcerias ou oportunidades.</p>
+
+            <ul class="contact-direct-list">
+              <li><strong>E-mail:</strong> lucas.gcarvalho080@gmail.com</li>
+              <li><strong>Telefone:</strong> (11) 96654-8781</li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form id="contact-form">
+              <label>Nome completo</label>
+              <input id="nome" required />
+
+              <label>E-mail</label>
+              <input id="email" type="email" required />
+
+              <label>Assunto</label>
+              <select id="assunto" required>
+                <option value="">Selecione</option>
+                <option value="oportunidade">Oportunidade</option>
+                <option value="parceria">Parceria</option>
+                <option value="feedback">Feedback</option>
+                <option value="outro">Outro</option>
+              </select>
+
+              <label>Mensagem</label>
+              <textarea id="mensagem" rows="4" required></textarea>
+
+              <button class="btn-primary" type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> · Portfólio Acadêmico
+    </footer>
+  </div>
+
+  <audio id="vote-sound" src="click.mp3" preload="auto"></audio>
+
+  <!-- Importando JS externo -->
+  <script src="back.js"></script>
+</body>
+</html>
